@@ -2,6 +2,10 @@
 
 <p align="center">A port of <a href="https://github.com/crimera/piko">Piko</a>'s patches for the new X app to <a href="https://reseam.app">Reseam</a>.</p>
 
+<p align="center">
+  <a href="https://reseam.app/add/?url=https%3A%2F%2Fgithub.com%2Fsyrupderg%2FReX"><img src=".github/assets/add-to-reseam.svg" alt="Add to Reseam"></a>
+</p>
+
 [Piko](https://github.com/crimera/piko) patches X with Morphe. ReX brings its patches for the new X app to Reseam, rewritten as native Reseam patches. It builds on [Reseam Patches](https://git.reseam.app/reseam/patches), which already covered part of what Piko does, and adds a few patches of its own.
 
 ReX is not an official Piko or Reseam project.
@@ -11,7 +15,12 @@ ReX is not an official Piko or Reseam project.
 
 ## Use
 
-1. Add `rex.reseam` to [Reseam Manager](https://reseam.app/download/).
+1. On your phone, install [Reseam Manager](https://reseam.app/download/), then tap **Add to Reseam** above. Before you accept, check that the key it shows is ReX's:
+
+   ```text
+   23f30623ec3af242f87d0b8a00a68e8807cca8617b40545b56e5cd9fa1d048c6
+   ```
+
 2. Pick X 12.48.1-prod.01 and the patches you want. All are on by default except **Import and export login**.
 3. Patch and install. To update an X you already patched, sign it with the same key and install over it. Uninstalling X signs you out.
 

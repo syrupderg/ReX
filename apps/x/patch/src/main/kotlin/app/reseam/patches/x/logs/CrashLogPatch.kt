@@ -1,0 +1,28 @@
+// SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
+// SPDX-FileCopyrightText: 2026 piko <https://github.com/crimera/piko>
+// SPDX-License-Identifier: GPL-3.0-only
+
+package app.reseam.patches.x.logs
+
+import app.reseam.patch.appEntry
+import app.reseam.patch.patch
+import app.reseam.patch.settings.onAction
+import app.reseam.patch.settings.section
+import app.reseam.patches.x.XPatchStrings
+import app.reseam.patches.x.core.X
+import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.xSettings
+import app.reseam.x.logs.bindings.CrashLog
+import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.XStrings
+
+val crashLog = patch(XPatchStrings.crashLog) {
+    description(XPatchStrings.crashLogDescription)
+    compatibleWith(X)
+    settings(xSettings, section(XSettingsPages.Advanced, XStrings.sectionDebugging, XSettings.keepCrashLog, XSettings.saveCrashLog))
+
+    execute {
+        appEntry { CrashLog.keep(application) }
+        onAction(XSettings.saveCrashLog) { CrashLog.save(activity) }
+    }
+}

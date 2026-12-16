@@ -1,0 +1,6 @@
+[bundle]
+name = "rex"
+author = "syrupderg"
+description = "Piko's patches for the new X app, ported to Reseam"
+license = "AGPL-3.0"
+format_version = 1

@@ -25,10 +25,10 @@ import app.reseam.patches.x.core.postOptionsState
 import app.reseam.patches.x.core.xIcon
 import app.reseam.patches.x.core.unitInstance
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.download.bindings.DownloadButton
-import app.reseam.x.postheader.bindings.DownloadClick
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.download.bindings.DownloadButton
+import dev.syrup.rex.x.postheader.bindings.DownloadClick
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 
 // Compose's defaults mask for padding(start, top, end, bottom): top and bottom left at 0.

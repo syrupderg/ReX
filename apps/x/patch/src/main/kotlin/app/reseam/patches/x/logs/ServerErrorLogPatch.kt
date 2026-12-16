@@ -13,9 +13,9 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.logs.bindings.ServerErrors
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.logs.bindings.ServerErrors
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 val serverErrorLog = patch(XPatchStrings.serverErrorLog) {
     description(XPatchStrings.serverErrorLogDescription)

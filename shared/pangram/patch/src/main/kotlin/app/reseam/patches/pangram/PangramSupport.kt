@@ -3,9 +3,9 @@
 
 package app.reseam.patches.pangram
 
-import app.reseam.pangram.bindings.Pangram
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.appEntry
+import dev.syrup.rex.pangram.bindings.Pangram
 
 /** Adds Pangram as an AI labels detector. */
 fun PatchRuntime.pangramSupport() {

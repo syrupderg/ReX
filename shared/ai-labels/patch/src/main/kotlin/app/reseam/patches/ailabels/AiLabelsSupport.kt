@@ -3,11 +3,11 @@
 
 package app.reseam.patches.ailabels
 
-import app.reseam.ailabels.bindings.AiLabels
-import app.reseam.ailabels.settings.AiLabelsSettings
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.appEntry
 import app.reseam.patch.settings.onAction
+import dev.syrup.rex.ailabels.bindings.AiLabels
+import dev.syrup.rex.ailabels.settings.AiLabelsSettings
 
 val aiLabelSettings = listOf(
     AiLabelsSettings.aiLabels,

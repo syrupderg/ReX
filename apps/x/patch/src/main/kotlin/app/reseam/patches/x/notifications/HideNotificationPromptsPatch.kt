@@ -12,11 +12,11 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
-import app.reseam.x.settings.XSettings
+import dev.syrup.rex.x.settings.XSettings
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.settings.XStrings
 
 private const val PROMPT_SWITCH = "x_lite_notifications_permission_prompt_enabled"
 

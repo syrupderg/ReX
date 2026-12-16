@@ -19,8 +19,8 @@ import app.reseam.patches.x.core.FUNCTION2
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 val hideReplyBar = patch(XPatchStrings.hideReplyBar) {
     description(XPatchStrings.hideReplyBarDescription)

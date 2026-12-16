@@ -3,11 +3,11 @@
 
 package app.reseam.patches.bundle
 
-import app.reseam.bundle.settings.BundleStrings
 import app.reseam.patch.settings.About
 import app.reseam.patch.settings.Link
 import app.reseam.patch.settings.Vector
 import app.reseam.patch.settings.Verbatim
+import dev.syrup.rex.bundle.settings.BundleStrings
 
 private const val SITE = "https://reseam.app"
 

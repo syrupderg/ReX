@@ -9,7 +9,7 @@ import app.reseam.patch.appEntry
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
-import app.reseam.x.postactions.bindings.HeldPostButton
+import dev.syrup.rex.x.postactions.bindings.HeldPostButton
 
 /** Tells which button under a post someone holds, and what the post holds. */
 val heldPostButtons = patch {

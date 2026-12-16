@@ -15,9 +15,9 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
 import app.reseam.patches.x.featureswitches.forceFeatureSwitch
-import app.reseam.x.profile.bindings.ProfileSort
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.profile.bindings.ProfileSort
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 val defaultProfileSort = patch(XPatchStrings.defaultProfileSort) {
     description(XPatchStrings.defaultProfileSortDescription)

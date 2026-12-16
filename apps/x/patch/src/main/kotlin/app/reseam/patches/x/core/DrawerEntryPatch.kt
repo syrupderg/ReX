@@ -12,7 +12,7 @@ import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.reserveLocal
 import app.reseam.patches.x.XPatchStrings
-import app.reseam.x.settings.bindings.OpenReseamSettings
+import dev.syrup.rex.x.settings.bindings.OpenReseamSettings
 
 val drawerEntry = patch(XPatchStrings.drawerEntry) {
     description(XPatchStrings.drawerEntryDescription)

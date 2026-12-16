@@ -8,7 +8,7 @@ import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
 import app.reseam.patch.patch
-import app.reseam.x.api.bindings.XApi
+import dev.syrup.rex.x.api.bindings.XApi
 
 // Every client X talks to its API with is an OkHttp client, and OkHttp keeps its names, so one
 // interceptor sees each request and response on every screen, before Apollo or Retrofit parse it.

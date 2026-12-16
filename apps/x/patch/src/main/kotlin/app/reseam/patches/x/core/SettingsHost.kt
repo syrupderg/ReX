@@ -3,10 +3,10 @@
 
 package app.reseam.patches.x.core
 
-import app.reseam.pangram.settings.PangramStrings
 import app.reseam.patch.settings.settingsHost
 import app.reseam.patches.bundle.reseamAbout
 import app.reseam.patches.bundle.reseamBrand
+import dev.syrup.rex.pangram.settings.PangramStrings
 
 val xSettings = settingsHost("x") {
     compatibleWith(X)

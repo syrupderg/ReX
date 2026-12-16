@@ -12,7 +12,7 @@ import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
-import app.reseam.x.posts.bindings.XPosts
+import dev.syrup.rex.x.posts.bindings.XPosts
 
 // A post's fields are found by the toString labels they follow, and each value inside them by its
 // declared type, so nothing names an obfuscated class or field.

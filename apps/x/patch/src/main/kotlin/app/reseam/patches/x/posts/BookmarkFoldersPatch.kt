@@ -15,9 +15,9 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.heldPostButtons
 import app.reseam.patches.x.core.postButtonEvent
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.postactions.bindings.BookmarkFolders
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.postactions.bindings.BookmarkFolders
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 val bookmarkFolders = patch(XPatchStrings.bookmarkFolders) {
     description(XPatchStrings.bookmarkFoldersDescription)

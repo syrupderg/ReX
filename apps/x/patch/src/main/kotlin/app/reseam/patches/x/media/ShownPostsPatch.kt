@@ -18,8 +18,8 @@ import app.reseam.patches.x.core.availablePost
 import app.reseam.patches.x.core.postHeader
 import app.reseam.patches.x.core.postOptionsState
 import app.reseam.patches.x.core.xPosts
-import app.reseam.x.download.bindings.ShownPosts
-import app.reseam.x.download.bindings.XMedia
+import dev.syrup.rex.x.download.bindings.ShownPosts
+import dev.syrup.rex.x.download.bindings.XMedia
 
 // Post headers report the post they draw, so a save knows which post its media came from.
 val shownPosts = patch {

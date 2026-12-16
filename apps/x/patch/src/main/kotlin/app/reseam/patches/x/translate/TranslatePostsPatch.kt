@@ -12,9 +12,9 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
-import app.reseam.x.translate.bindings.PostTranslations
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
+import dev.syrup.rex.x.translate.bindings.PostTranslations
 
 val translatePosts = patch(XPatchStrings.translatePosts) {
     description(XPatchStrings.translatePostsDescription)

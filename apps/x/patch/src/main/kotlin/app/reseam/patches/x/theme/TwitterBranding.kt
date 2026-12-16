@@ -21,8 +21,8 @@ import app.reseam.patches.x.core.XColors
 import app.reseam.patches.x.core.mainActivityAttachBaseContext
 import app.reseam.patches.x.core.mainActivityOnCreate
 import app.reseam.patches.x.core.composerAtEntry
-import app.reseam.x.theme.bindings.TwitterWording
-import app.reseam.x.theme.bindings.XTheme
+import dev.syrup.rex.x.theme.bindings.TwitterWording
+import dev.syrup.rex.x.theme.bindings.XTheme
 
 // The Twitter bird on a 24-unit grid, from Simple Icons 9.21.0 (CC0-1.0).
 private const val BIRD =

@@ -14,9 +14,9 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.heldPostButtons
 import app.reseam.patches.x.core.postButtonEvent
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.postactions.bindings.PostData
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.postactions.bindings.PostData
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 val showPostData = patch(XPatchStrings.showPostData) {
     description(XPatchStrings.showPostDataDescription)

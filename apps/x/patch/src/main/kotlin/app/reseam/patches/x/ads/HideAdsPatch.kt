@@ -13,9 +13,9 @@ import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
 import app.reseam.patches.x.timeline.timelineQueryFilter
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
-import app.reseam.x.timeline.bindings.TimelineQueryFilter
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
+import dev.syrup.rex.x.timeline.bindings.TimelineQueryFilter
 
 val hideAds = patch(XPatchStrings.hideAds) {
     description(XPatchStrings.hideAdsDescription)

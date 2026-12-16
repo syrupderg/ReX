@@ -13,9 +13,9 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.profile.bindings.ProfileMedia
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.profile.bindings.ProfileMedia
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 val defaultMediaTab = patch(XPatchStrings.defaultMediaTab) {
     description(XPatchStrings.defaultMediaTabDescription)

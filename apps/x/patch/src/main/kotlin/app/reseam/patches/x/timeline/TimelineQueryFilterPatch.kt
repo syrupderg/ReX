@@ -10,7 +10,7 @@ import app.reseam.patch.methodTarget
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patches.x.core.X
-import app.reseam.x.timeline.bindings.TimelineQueryFilter
+import dev.syrup.rex.x.timeline.bindings.TimelineQueryFilter
 
 private const val TIMELINE_VIEW_SCHEMA_QUERY = "SELECT name, sql FROM sqlite_master WHERE type = 'view' AND name = 'TimelineView'"
 

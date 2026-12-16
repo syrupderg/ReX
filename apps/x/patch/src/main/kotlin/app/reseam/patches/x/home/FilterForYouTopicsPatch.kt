@@ -17,9 +17,9 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.home.bindings.ForYouTopics
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.home.bindings.ForYouTopics
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 val filterForYouTopics = patch(XPatchStrings.filterForYouTopics) {
     description(XPatchStrings.filterForYouTopicsDescription)

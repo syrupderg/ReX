@@ -8,11 +8,11 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
-import app.reseam.x.settings.XSettings
+import dev.syrup.rex.x.settings.XSettings
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.settings.XStrings
 
 val hidePromotionPrompts = patch(XPatchStrings.hidePromotionPrompts) {
     description(XPatchStrings.hidePromotionPromptsDescription)

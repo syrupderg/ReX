@@ -21,9 +21,9 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
-import app.reseam.x.theme.bindings.XTheme
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
+import dev.syrup.rex.x.theme.bindings.XTheme
 
 val themes = patch(XPatchStrings.themes) {
     description(XPatchStrings.themesDescription)

@@ -3,12 +3,12 @@
 
 package app.reseam.patches.x.theme
 
-import app.reseam.fonts.settings.FontStrings
 import app.reseam.patch.settings.section
 import app.reseam.patches.fonts.customFontFor
 import app.reseam.patches.fonts.fontSettings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
+import dev.syrup.rex.fonts.settings.FontStrings
 
 val customFont = customFontFor(X, xSettings, section(XSettingsPages.Appearance, FontStrings.sectionText, *fontSettings))

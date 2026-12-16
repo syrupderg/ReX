@@ -18,9 +18,9 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.forceFlagWhen
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.home.bindings.HomeTabs
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.home.bindings.HomeTabs
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 val customizeHomeTabs = patch(XPatchStrings.customizeHomeTabs) {
     description(XPatchStrings.customizeHomeTabsDescription)

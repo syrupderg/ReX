@@ -5,7 +5,7 @@ package app.reseam.patches.x.core
 
 import app.reseam.patch.settings.SettingsPage
 import app.reseam.patch.settings.Vector
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.settings.XStrings
 
 /** X's menu structure; the SDK only knows generic pages and sections. */
 internal object XSettingsPages {

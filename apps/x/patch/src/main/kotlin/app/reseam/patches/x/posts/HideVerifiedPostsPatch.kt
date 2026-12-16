@@ -12,9 +12,9 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.postfilters.bindings.VerifiedPosts
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.postfilters.bindings.VerifiedPosts
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 val hideVerifiedPosts = patch(XPatchStrings.hideVerifiedPosts) {
     description(XPatchStrings.hideVerifiedPostsDescription)

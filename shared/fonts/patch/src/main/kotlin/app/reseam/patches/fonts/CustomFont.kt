@@ -3,9 +3,6 @@
 
 package app.reseam.patches.fonts
 
-import app.reseam.fonts.bindings.FontFiles
-import app.reseam.fonts.bindings.Fonts
-import app.reseam.fonts.settings.FontSettings
 import app.reseam.patch.CompatiblePackage
 import app.reseam.patch.ExtMethod
 import app.reseam.patch.PatchRuntime
@@ -26,6 +23,9 @@ import app.reseam.patch.settings.SettingsHost
 import app.reseam.patch.settings.SettingsSection
 import app.reseam.patch.settings.onAction
 import app.reseam.patch.types.MethodRef
+import dev.syrup.rex.fonts.bindings.FontFiles
+import dev.syrup.rex.fonts.bindings.Fonts
+import dev.syrup.rex.fonts.settings.FontSettings
 
 val fontSettings = arrayOf(FontSettings.font, FontSettings.fontFile)
 

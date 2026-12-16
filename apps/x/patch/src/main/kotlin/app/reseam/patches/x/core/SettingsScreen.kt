@@ -17,7 +17,7 @@ import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
 import app.reseam.patch.point
-import app.reseam.x.settings.bindings.SettingsRows
+import dev.syrup.rex.x.settings.bindings.SettingsRows
 
 const val RESEAM_SETTINGS = "Reseam Settings"
 

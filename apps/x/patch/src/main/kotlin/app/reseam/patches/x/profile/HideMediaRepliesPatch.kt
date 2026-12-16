@@ -25,9 +25,9 @@ import app.reseam.patches.x.core.authorIdValue
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xIcon
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.postfilters.bindings.MediaReplies
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.postfilters.bindings.MediaReplies
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 
 val hideMediaReplies = patch(XPatchStrings.hideMediaReplies) {
     description(XPatchStrings.hideMediaRepliesDescription)

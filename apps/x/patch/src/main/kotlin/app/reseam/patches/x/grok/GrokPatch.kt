@@ -17,12 +17,12 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.drawerItems
-import app.reseam.x.navigation.bindings.Drawer
-import app.reseam.x.settings.XSettings
+import dev.syrup.rex.x.navigation.bindings.Drawer
+import dev.syrup.rex.x.settings.XSettings
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.settings.XStrings
 
 val grok = patch(XPatchStrings.grok) {
     description(XPatchStrings.grokDescription)

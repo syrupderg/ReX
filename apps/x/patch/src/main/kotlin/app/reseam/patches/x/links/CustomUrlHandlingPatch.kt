@@ -11,9 +11,9 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.MAIN_ACTIVITY
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
-import app.reseam.x.links.bindings.UrlHandling
-import app.reseam.x.settings.XSettings
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.links.bindings.UrlHandling
+import dev.syrup.rex.x.settings.XSettings
+import dev.syrup.rex.x.settings.XStrings
 import app.reseam.patches.x.core.xSettings
 
 // Keep in sync with UrlHandling.mirrorHosts in the extension.

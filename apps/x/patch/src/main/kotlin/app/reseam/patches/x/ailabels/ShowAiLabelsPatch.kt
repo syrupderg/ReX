@@ -29,12 +29,12 @@ import app.reseam.patches.x.core.unitInstance
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xPosts
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.ailabels.bindings.XAiLabels
-import app.reseam.x.postheader.bindings.ImageLabelFactory
-import app.reseam.x.postheader.bindings.ImageLabelUpdate
-import app.reseam.x.postheader.bindings.TextLabelFactory
-import app.reseam.x.postheader.bindings.TextLabelUpdate
-import app.reseam.x.settings.XStrings
+import dev.syrup.rex.x.ailabels.bindings.XAiLabels
+import dev.syrup.rex.x.postheader.bindings.ImageLabelFactory
+import dev.syrup.rex.x.postheader.bindings.ImageLabelUpdate
+import dev.syrup.rex.x.postheader.bindings.TextLabelFactory
+import dev.syrup.rex.x.postheader.bindings.TextLabelUpdate
+import dev.syrup.rex.x.settings.XStrings
 
 val showAiLabels = patch(AiLabelsPatchStrings.showAiLabels) {
     description(AiLabelsPatchStrings.showAiLabelsDescription)
